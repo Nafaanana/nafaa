@@ -1,0 +1,191 @@
+<!DOCTYPE html>  
+<html lang="ar">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>تطبيق بيع وشراء المنتجات</title>  
+    <link rel="stylesheet" href="styles.css">  
+</head>  
+<body>  
+    <header>  
+        <h1>تطبيق بيع وشراء المنتجات</h1>  
+    </header>  
+    <nav>  
+        <ul>  
+            <li><a href="#electronics">إلكترونيات</a></li>  
+            <li><a href="#clothing">ملابس</a></li>  
+            <li><a href="#furniture">أثاث</a></li>  
+        </ul>  
+    </nav>  
+    <main id="product-list">  
+        <!-- محتوى المنتجات سيظهر هنا -->  
+    </main>  
+    <footer>  
+        <p>جميع الحقوق محفوظة &copy; 2025</p>  
+    </footer>  
+    <script src="script.js"></script>  
+</body>  
+</html>
+<main id="product-list">  
+    <h2>تعديل المنتج</h2>  
+    <div id="edit-form" style="display:none;">  
+        <input type="text" id="product-name" placeholder="اسم المنتج">  
+        <input type="text" id="product-price" placeholder="السعر">  
+        <input type="text" id="product-image" placeholder="رابط الصورة">  
+        <button id="save-button">حفظ التغييرات</button>  
+    </div>  
+    <!-- محتوى المنتجات سيظهر هنا -->  
+</main>
+<!DOCTYPE html>  
+<html lang="ar">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>تطبيق بيع وشراء المنتجات</title>  
+    <link rel="stylesheet" href="styles.css">  
+</head>  
+<body>  
+    <header>  
+        <h1>تطبيق بيع وشراء المنتجات</h1>  
+    </header>  
+    <nav>  
+        <ul id="section-list">  
+            <li><button onclick="addSection('إلكترونيات')">إلكترونيات</button></li>  
+            <li><button onclick="addSection('ملابس')">ملابس</button></li>  
+            <li><button onclick="addSection('أثاث')">أثاث</button></li>  
+        </ul>  
+    </nav>  
+    <main id="product-list">  
+        <h2>تعديل المنتج</h2>  
+        <div id="edit-form" style="display:none;">  
+            <input type="text" id="product-name" placeholder="اسم المنتج">  
+            <input type="text" id="product-price" placeholder="السعر">  
+            <input type="text" id="product-image" placeholder="رابط الصورة">  
+            <button id="save-button">حفظ التغييرات</button>  
+        </div>  
+        <h2>إضافة منتج</h2>  
+        <input type="text" id="new-product-name" placeholder="اسم المنتج الجديد">  
+        <input type="text" id="new-product-price" placeholder="السعر الجديد">  
+        <input type="text" id="new-product-image" placeholder="رابط الصورة الجديد">  
+        <button id="add-button">إضافة منتج</button>  
+        <div id="availability-container"></div>  
+        <!-- محتوى المنتجات سيظهر هنا -->  
+    </main>  
+    <footer>  
+        <p>جميع الحقوق محفوظة &copy; 2025</p>  
+    </footer>  
+    <script src="script.js"></script>  
+</body>  
+</html>
+<!DOCTYPE html>  
+<html lang="ar">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>تطبيق بيع وشراء المنتجات</title>  
+    <link rel="stylesheet" href="styles.css">  
+</head>  
+<body>  
+    <header>  
+        <h1>تطبيق بيع وشراء المنتجات</h1>  
+    </header>  
+    <nav>  
+        <ul id="section-list">  
+            <li><button onclick="addSection('إلكترونيات')">إلكترونيات</button></li>  
+            <li><button onclick="addSection('ملابس')">ملابس</button></li>  
+            <li><button onclick="addSection('أثاث')">أثاث</button></li>  
+        </ul>  
+    </nav>  
+    <main id="product-list">  
+        <h2>تعديل المنتج</h2>  
+        <div id="edit-form" style="display:none;">  
+            <input type="text" id="product-name" placeholder="اسم المنتج">  
+            <input type="text" id="product-price" placeholder="السعر">  
+            <input type="text" id="product-image" placeholder="رابط الصورة">  
+            <button id="save-button">حفظ التغييرات</button>  
+        </div>  
+        <h2>إضافة منتج</h2>  
+        <input type="text" id="new-product-name" placeholder="اسم المنتج الجديد">  
+        <input type="text" id="new-product-price" placeholder="السعر الجديد">  
+        <input type="text" id="new-product-image" placeholder="رابط الصورة الجديد">  
+        <button id="add-button">إضافة منتج</button>  
+        <div id="availability-container"></div>  
+
+        <h2>إدارة كلمة المرور</h2>  
+        <input type="password" id="current-password" placeholder="أدخل كلمة المرور الحالية">  
+        <input type="password" id="new-password" placeholder="أدخل كلمة المرور الجديدة">  
+        <button id="change-password-button">تغيير كلمة المرور</button>  
+
+        <!-- محتوى المنتجات سيظهر هنا -->  
+    </main>  
+    <footer>  
+        <p>جميع الحقوق محفوظة &copy; 2025</p>  
+    </footer>  
+    <script src="script.js"></script>  
+</body>  
+</html>
+<!DOCTYPE html>  
+<html lang="ar">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>تطبيق بيع وشراء المنتجات</title>  
+    <link rel="stylesheet" href="styles.css">  
+</head>  
+<body>  
+    <header>  
+        <h1>تطبيق بيع وشراء المنتجات</h1>  
+    </header>  
+    <main id="main-content">  
+        <div id="register-form">  
+            <h2>إنشاء حساب جديد</h2>  
+            <input type="text" id="user-phone" placeholder="رقم الهاتف">  
+            <input type="password" id="user-password" placeholder="كلمة المرور">  
+            <button id="register-button">تسجيل</button>  
+            <p id="registration-message"></p>  
+        </div>  
+        
+        <div id="login-form" style="display:none;">  
+            <h2>تسجيل الدخول</h2>  
+            <input type="text" id="login-phone" placeholder="رقم الهاتف">  
+            <input type="password" id="login-password" placeholder="كلمة المرور">  
+            <button id="login-button">تسجيل الدخول</button>  
+            <p id="login-message"></p>  
+        </div>  
+
+        <div id="verification-form" style="display:none;">  
+            <h2>تحقق من رقم الهاتف</h2>  
+            <input type="text" id="verification-code" placeholder="أدخل رمز التحقق">  
+            <button id="verify-button">تأكيد</button>  
+            <p id="verification-message"></p>  
+        </div>  
+
+        <div id="product-list" style="display:none;">  
+            <h2>تعديل المنتج</h2>  
+            <div id="edit-form" style="display:none;">  
+                <input type="text" id="product-name" placeholder="اسم المنتج">  
+                <input type="text" id="product-price" placeholder="السعر">  
+                <input type="text" id="product-image" placeholder="رابط الصورة">  
+                <button id="save-button">حفظ التغييرات</button>  
+            </div>  
+            <h2>إضافة منتج</h2>  
+            <input type="text" id="new-product-name" placeholder="اسم المنتج الجديد">  
+            <input type="text" id="new-product-price" placeholder="السعر الجديد">  
+            <input type="text" id="new-product-image" placeholder="رابط الصورة الجديد">  
+            <button id="add-button">إضافة منتج</button>  
+            <div id="availability-container"></div>  
+
+            <h2>إدارة كلمة المرور</h2>  
+            <input type="password" id="current-password" placeholder="أدخل كلمة المرور الحالية">  
+            <input type="password" id="new-password" placeholder="أدخل كلمة المرور الجديدة">  
+            <button id="change-password-button">تغيير كلمة المرور</button>  
+
+            <!-- محتوى المنتجات سيظهر هنا -->  
+        </div>  
+    </main>  
+    <footer>  
+        <p>جميع الحقوق محفوظة &copy; 2025</p>  
+    </footer>  
+    <script src="script.js"></script>  
+</body>  
+</html>
